@@ -1,1 +1,1 @@
-Host=??http://localhost/Wormino2??
+Host=??http://localhost/Wormino2/??
