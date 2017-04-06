@@ -1,1 +1,1 @@
-Host=??https://wormino2.000webhostapp.com/index.php/??
+Host=??https://wormino2.000webhostapp.com/??
